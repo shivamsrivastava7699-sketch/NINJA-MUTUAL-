@@ -29,4 +29,4 @@ COPY HOSTING.py /app/HOSTING.py
 
 RUN mkdir -p /app/data && chmod 755 /app /app/data
 
-CMD ["python", "-u", "/app/main.py"]
+CMD ["python", "-u", "/app/HOSTING.py"]
